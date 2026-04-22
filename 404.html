@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 - Page Not Found | Omkar Kumar Sharma</title>
+<meta name="description" content="The page you are looking for could not be found." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="reports-topbar">
+  <div class="container reports-topbar-inner">
+    <a href="index.html" class="text-minimal">OMKAR - CIVIL ENGINEER</a>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">D</button>
+    </div>
+  </div>
+</header>
+
+<main class="error-main">
+  <section class="section">
+    <div class="container">
+      <div class="error-shell">
+        <p class="text-minimal muted">PAGE NOT FOUND</p>
+        <p class="error-code" aria-hidden="true">404</p>
+        <h1 class="section-title error-title">The page you requested does not exist.</h1>
+        <p class="lead error-lead">The link might be outdated, or the URL may be incorrect. Use the options below to continue browsing.</p>
+
+        <div class="error-path-wrap">
+          <p class="text-minimal muted">REQUESTED URL</p>
+          <p class="error-path" id="missingPath">/</p>
+        </div>
+
+        <div class="error-actions">
+          <a href="index.html" class="btn btn-primary">GO TO HOME</a>
+          <button type="button" class="btn btn-outline" id="backBtn">GO BACK</button>
+        </div>
+
+        <div class="error-meta">
+          <p class="small muted" id="redirectText">Auto-redirect in 12s.</p>
+          <div class="error-progress" aria-hidden="true"><span id="redirectProgress"></span></div>
+          <div class="error-controls">
+            <button type="button" class="text-minimal error-control-btn" id="toggleRedirectBtn">PAUSE REDIRECT</button>
+            <button type="button" class="text-minimal error-control-btn" id="cancelRedirectBtn">CANCEL REDIRECT</button>
+          </div>
+        </div>
+
+        <div class="error-links">
+          <a href="index.html#contact" class="link-underline">CONTACT -></a>
+          <a href="reports.html" class="link-underline">VIEW REPORTS -></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="text-minimal muted">&copy; <span id="errorYear"></span> OMKAR KUMAR SHARMA - CIVIL ENGINEER</p>
+    <div class="footer-links">
+      <a href="index.html" class="text-minimal muted">HOME</a>
+      <a href="index.html#contact" class="text-minimal muted">CONTACT</a>
+      <a href="reports.html" class="text-minimal muted">REPORTS</a>
+    </div>
+  </div>
+</footer>
+
+<script src="404.js"></script>
+</body>
+</html>
